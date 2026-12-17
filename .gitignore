@@ -1,0 +1,9 @@
+# Sorties de compilation : le paquet signe se publie en "release", pas dans le depot
+bin/
+dist/
+*.tmp
+# Fichiers de certificat ou de cle : ne jamais les versionner
+*.pfx
+*.p12
+*.cer
+*.key
